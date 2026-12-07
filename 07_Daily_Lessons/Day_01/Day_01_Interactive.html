@@ -1,0 +1,112 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Day 01 — Job Description Analysis &amp; Interview Strategy</title>
+<style>
+:root{--bg:#f5f7fb;--ink:#172033;--muted:#64748b;--line:#dbe2ec;--accent:#2457c5;--good:#16865a}
+*{box-sizing:border-box}body{font:16px/1.65 system-ui,Segoe UI,sans-serif;background:var(--bg);color:var(--ink);margin:0}
+header{background:#14213d;color:white;padding:25px max(20px,calc((100% - 940px)/2))}header p{color:#d7e0f3}
+main{max-width:940px;margin:24px auto;padding:0 18px}article,.tools{background:white;border:1px solid var(--line);border-radius:12px;padding:22px;margin-bottom:16px}
+h1{font-size:28px}h2{font-size:22px;border-bottom:1px solid #e5eaf1;padding-bottom:6px;margin-top:28px}h3{font-size:18px;margin-top:20px}
+pre{white-space:pre-wrap;background:#101827;color:#e6edf7;padding:14px;border-radius:8px;overflow:auto}code{background:#edf1f7;padding:2px 4px;border-radius:4px}
+.task{padding:5px 0}blockquote{border-left:3px solid var(--accent);padding-left:14px;color:#475569}
+button{padding:8px 12px;border:1px solid #cbd5e1;background:white;border-radius:8px;cursor:pointer}.muted{color:var(--muted)}
+.bar{height:8px;background:#e5eaf1;border-radius:9px;overflow:hidden}.fill{height:100%;background:var(--good);width:0}label{display:block;padding:7px 0}input{margin-right:8px}
+</style></head><body><header><small>INTERVIEW MASTERY · DAY 01 OF 21</small><h1>Job Description Analysis &amp; Interview Strategy</h1><p>Interactive learning companion · Markdown remains the authoritative source.</p></header>
+<main><section class="tools"><b>Lesson progress</b><div class="bar"><div class="fill" id="fill"></div></div><p id="count" class="muted">0 of 6 completion items checked</p><div id="checks"></div><button id="reset">Reset checklist</button></section>
+<article><h1>Day 01 — Job Description Analysis &amp; Interview Strategy</h1>
+<p><strong>Program:</strong> Java Full Stack + Agentic AI Interview Mastery  </p>
+<p><strong>Focus:</strong> Role expectations, skill map, experience alignment, interview rounds, project scope</p>
+<h2>1. Learning objectives</h2>
+<p>By the end of this lesson, you should be able to:</p>
+<ul>
+<li>Explain the main concepts in this lesson without relying on framework buzzwords.</li>
+<li>Implement or design a small working example.</li>
+<li>Describe failure modes, security implications and trade-offs.</li>
+<li>Connect the topic to the Enterprise Agentic AI Assistant capstone.</li>
+<li>Answer interview questions at explanation, implementation and architecture levels.</li>
+</ul>
+<h2>2. Core concepts</h2>
+<h3>What to understand</h3>
+<p>Role expectations, skill map, experience alignment, interview rounds, project scope</p>
+<p>Treat this lesson as an engineering topic, not a vocabulary exercise. Start with the problem being solved, identify the inputs and outputs, understand the control flow, and then examine correctness, security, performance and operational behaviour.</p>
+<h3>Engineering reasoning</h3>
+<p>For each design choice, ask:</p>
+<ol>
+<li>1. What requirement does this solve?</li>
+<li>2. What assumptions am I making?</li>
+<li>3. What can fail, and how will the system recover?</li>
+<li>4. What data is sensitive or access-controlled?</li>
+<li>5. How will I test correctness?</li>
+<li>6. What metrics or logs will prove that it works?</li>
+<li>7. What is the simplest design that meets the requirement?</li>
+</ol>
+<h2>3. Practical implementation guidance</h2>
+<p>Use the following implementation sequence:</p>
+<ol>
+<li>1. Create a small reproducible example with synthetic data.</li>
+<li>2. Define input/output contracts before implementation.</li>
+<li>3. Implement the happy path.</li>
+<li>4. Add validation and explicit error handling.</li>
+<li>5. Add tests for edge cases and failure paths.</li>
+<li>6. Add structured logs and useful metrics.</li>
+<li>7. Document how to run the example locally.</li>
+<li>8. Record one design trade-off and one limitation.</li>
+</ol>
+<p><strong>Suggested assignment:</strong> Explain the role in two minutes; classify each skill as strong, working, learning or not started; prepare three STAR stories.</p>
+<p><strong>Expected deliverable:</strong> A written JD gap map and three evidence-based experience stories.</p>
+<h2>4. Interview questions and model answers</h2>
+<h3>Q1. How would you explain the main purpose of this topic?</h3>
+<p><strong>Answer:</strong> Explain the business or engineering problem first, then describe the mechanism and the conditions under which the approach is useful. A strong answer includes one concrete example and at least one limitation.</p>
+<h3>Q2. What trade-offs should an engineer consider?</h3>
+<p><strong>Answer:</strong> Consider correctness, complexity, latency, throughput, cost, security, maintainability and operational support. The right choice depends on workload and constraints; avoid claiming that one technology is universally best.</p>
+<h3>Q3. How would you test the implementation?</h3>
+<p><strong>Answer:</strong> Test the normal path, boundary conditions, invalid inputs, dependency failures and concurrency where relevant. Keep deterministic logic in unit tests; use integration tests for real boundaries and explicit evaluation datasets for probabilistic AI behaviour.</p>
+<h3>Q4. How would you make the solution production-ready?</h3>
+<p><strong>Answer:</strong> Add authentication and authorization, input validation, bounded timeouts/retries, observability, resource limits, deployment automation, rollback strategy and documented operational procedures. Define measurable success criteria before launch.</p>
+<h3>Q5. How would you explain the design to a stakeholder?</h3>
+<p><strong>Answer:</strong> Start with the user problem and expected outcome. Show the simplest architecture, explain the key trade-offs in business terms, identify risks and demonstrate how success will be measured.</p>
+<h2>5. Capstone connection</h2>
+<p>Relate today&#x27;s concepts to the Enterprise Agentic AI Assistant:</p>
+<ul>
+<li>Java/Spring Boot provides the enterprise API and business boundary.</li>
+<li>Python/FastAPI hosts retrieval and agent orchestration.</li>
+<li>The LLM proposes language-based reasoning or tool selection, but does not grant permissions.</li>
+<li>Retrieval and tools must enforce user authorization.</li>
+<li>State-changing actions require explicit policy checks and, where appropriate, human approval.</li>
+<li>Tests and telemetry must cover both software behaviour and AI quality.</li>
+</ul>
+<h2>6. Hands-on assignment</h2>
+<p>Explain the role in two minutes; classify each skill as strong, working, learning or not started; prepare three STAR stories.</p>
+<h3>Submission checklist</h3>
+<p class="task">☐ Code or design artifact is committed.</p>
+<p class="task">☐ README explains prerequisites and run instructions.</p>
+<p class="task">☐ Tests cover normal and failure cases.</p>
+<p class="task">☐ Security and access-control assumptions are documented.</p>
+<p class="task">☐ One trade-off and one limitation are written down.</p>
+<p class="task">☐ I can explain the result in three minutes.</p>
+<h2>7. Self-assessment</h2>
+<p>Rate yourself honestly:</p>
+<ul>
+<li><strong>Strong:</strong> I can explain, implement and defend the design.</li>
+<li><strong>Working:</strong> I have implemented it but need revision.</li>
+<li><strong>Learning:</strong> I understand the concept but need hands-on practice.</li>
+<li><strong>Not started:</strong> I need to learn it from the beginning.</li>
+</ul>
+<h2>8. End-of-day interview drill</h2>
+<p>Give a two-minute answer covering:</p>
+<ol>
+<li>1. The problem.</li>
+<li>2. The chosen design.</li>
+<li>3. How it works.</li>
+<li>4. Failure and security handling.</li>
+<li>5. How you tested it.</li>
+<li>6. What you would improve next.</li>
+</ol>
+<hr>
+<p><strong>Next lesson:</strong> Day 02 — Java 17/21 Core Engineering.</p></article></main>
+<script>
+const items=["Read the lesson and identify unfamiliar concepts","Explain the core concepts without notes","Complete the hands-on assignment","Run or review the tests","Write one trade-off and one limitation","Answer the interview drill aloud"];
+const key="interview-mastery-day-01";let s={};try{s=JSON.parse(localStorage.getItem(key)||"{}")}catch(e){}
+const root=document.getElementById("checks");items.forEach((v,i)=>{let l=document.createElement("label"),c=document.createElement("input");c.type="checkbox";c.checked=!!s[i];c.onchange=()=>{s[i]=c.checked;save()};l.append(c,document.createTextNode(v));root.append(l)});
+function save(){try{localStorage.setItem(key,JSON.stringify(s))}catch(e){}update()}
+function update(){let n=items.filter((_,i)=>s[i]).length;document.getElementById("fill").style.width=(n/items.length*100)+"%";document.getElementById("count").textContent=n+" of "+items.length+" completion items checked"}
+document.getElementById("reset").onclick=()=>{s={};root.querySelectorAll("input").forEach(c=>c.checked=false);save()};update();
+</script></body></html>
